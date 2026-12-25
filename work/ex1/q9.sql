@@ -1,0 +1,1 @@
+SELECT COUNT(DISTINCT name) AS language_count FROM language
